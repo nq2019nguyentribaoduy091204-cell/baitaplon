@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "BookStore",
+    "slug": "bookstore",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/snack-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nhom.bookstore"
+    },
+    "android": {
+      "package": "com.nhom.bookstore"
+    }
+  }
+}
